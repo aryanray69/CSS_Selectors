@@ -1,0 +1,48 @@
+body{
+    background-color: #f78764
+}
+.head{
+    color: #083d77;
+}
+#bglime{
+    background-color: #f4d35e;
+}
+.insideHeading{
+    color: red;
+}
+p{
+    color: white;
+}
+#para{
+    color: green;
+}
+.insidePara{
+    color: rgb(0, 0, 0);
+    font-size: 30px;
+}
+ul li:nth-child(1) a{
+    color: red;
+}
+ul li:nth-child(2) a{
+    color: darkgreen;
+}
+
+ol li:nth-child(1){
+    color: black;
+}
+
+ol li:nth-child(2){
+    color: blue;
+}
+
+ol li:nth-child(3){
+    color: red;
+}
+
+ol li:nth-child(4){
+    color: green;
+}
+
+ol li:nth-child(5){
+    color: black;
+}
